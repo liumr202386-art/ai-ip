@@ -1,0 +1,93 @@
+2025-08-19 12:15:39,554 - INFO - 当前工作目录: D:\python\源代码
+2025-08-19 12:15:39,556 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "d:\python\源代码\amazonAuto.py", line 907, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "d:\python\源代码\amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:17:32,334 - INFO - 当前工作目录: D:\python\源代码
+2025-08-19 12:17:32,336 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "d:\python\源代码\amazonAuto.py", line 905, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "d:\python\源代码\amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:20:12,241 - INFO - 当前工作目录: D:\python\源代码\py-ip
+2025-08-19 12:20:20,705 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "d:\python\源代码\py-ip\amazonAuto.py", line 905, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "d:\python\源代码\py-ip\amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:21:58,869 - INFO - 当前工作目录: D:\python\源代码\py-ip
+2025-08-19 12:22:06,778 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 905, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:22:16,076 - INFO - 当前工作目录: D:\python\源代码\py-ip
+2025-08-19 12:22:53,353 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 905, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:23:01,068 - INFO - 当前工作目录: D:\python\源代码\py-ip
+2025-08-19 12:23:22,371 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 905, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:23:26,122 - INFO - 当前工作目录: D:\python\源代码\py-ip
+2025-08-19 12:23:33,625 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 905, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:23:37,145 - INFO - 当前工作目录: D:\python\源代码\py-ip
+2025-08-19 12:32:31,345 - ERROR - 主程序执行出错: not enough values to unpack (expected 4, got 3)
+Traceback (most recent call last):
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 905, in <module>
+    search_keywords,window_ids,run_time,open_count,mode = get_search_keywords()
+                                                          ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\python\源代码\py-ip/amazonAuto.py", line 117, in get_search_keywords
+    saved_keywords, saved_window_ids, saved_execution_time, concurrent_num = load_config()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 3)
+
+2025-08-19 12:32:37,230 - INFO - 当前工作目录: D:\python\源代码\py-ip
+2025-08-19 12:32:41,622 - DEBUG - Starting new HTTP connection (1): local.adspower.net:50325
+2025-08-19 12:32:43,708 - ERROR - 获取分组失败: HTTPConnectionPool(host='local.adspower.net', port=50325): Max retries exceeded with url: /api/v1/group/list?page_size=2000 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F7EB8BDA90>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
+2025-08-19 12:32:43,847 - DEBUG - Starting new HTTP connection (1): local.adspower.net:50325
+2025-08-19 12:32:45,881 - ERROR - 获取窗口ID失败: HTTPConnectionPool(host='local.adspower.net', port=50325): Max retries exceeded with url: /api/v1/user/list?page_size=100 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F7EB8D60D0>: Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。'))
